@@ -27,9 +27,9 @@ Third-year Computer Science student experienced in web development and DevOps, w
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&commits_year=2025)<br/>
+![](https://github-readme-stats.vercel.app/api?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&commits_year=2024)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=VeluRahul&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact&commits_year=2024)
 
 ---
 
