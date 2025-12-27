@@ -13,6 +13,11 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+  - LeetCode [https://leetcode.com/u/velurahul7/](https://leetcode.com/u/velurahul7/)
+
+- HackerRank [https://www.hackerrank.com/profile/2023cs0566](https://www.hackerrank.com/profile/2023cs0566)
+
+- Linkedin **https://linkedin.com/in/velurahul/**
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
