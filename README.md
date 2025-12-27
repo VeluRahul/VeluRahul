@@ -25,6 +25,7 @@ Third-year Computer Science student experienced in web development and DevOps, w
 
 ---
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VeluRahul&show_icons=true)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&commits_year=2024)<br/>
