@@ -1,5 +1,4 @@
 
-[ReadMe (1).md](https://github.com/user-attachments/files/24354639/ReadMe.1.md)
 # 💫 About Me:
 Third-year Computer Science student experienced in web development and DevOps, with a growing focus on cloud computing and scalable system design.
 
