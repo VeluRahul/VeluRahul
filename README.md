@@ -3,7 +3,7 @@
 Third-year Computer Science student experienced in web development and DevOps, with a growing focus on cloud computing and scalable system design.
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=FAC151&style=flat&base=500" />
+  <img src="https://komarev.com/ghpvc/?username=VeluRahul&color=FAC151&style=flat&base=500" />
 </p>
 
 
