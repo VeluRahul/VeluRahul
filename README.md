@@ -25,12 +25,11 @@ Third-year Computer Science student experienced in web development and DevOps, w
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VeluRahul&show_icons=true)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&commits_year=2024)<br/>
+![](https://github-readme-stats.vercel.app/api?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=VeluRahul&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact&commits_year=2024)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=VeluRahul&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact&)
 
 ---
 
@@ -39,6 +38,15 @@ Third-year Computer Science student experienced in web development and DevOps, w
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VeluRahul&show_icons=true&theme=aura)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=VeluRahul&layout=compact&theme=aura)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=VeluRahul&show_icons=true&theme=aura" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=VeluRahul&theme=aura&hide_border=false" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VeluRahul&layout=compact&theme=aura" />
+</p>
 
 
 
