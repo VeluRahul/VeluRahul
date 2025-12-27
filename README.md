@@ -3,7 +3,6 @@
 Third-year Computer Science student experienced in web development and DevOps, with a growing focus on cloud computing and scalable system design.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=VeluRahul&icon=0&color=0)](https://visitcount.itsvg.in)
 
 
 
