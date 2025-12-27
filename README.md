@@ -5,7 +5,9 @@ Third-year Computer Science student experienced in web development and DevOps, w
 ---
 
 
+![](https://komarev.com/ghpvc/?username=VeluRahul&style=flat-square)
 
+---
 
 ## 🌐 Socials:
 [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/velurahul7/)
@@ -36,7 +38,7 @@ Third-year Computer Science student experienced in web development and DevOps, w
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=VeluRahul&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 
 
