@@ -1,5 +1,5 @@
 
-# 💫 About Me:
+# 👨‍💻 About Me:
 Third-year Computer Science student experienced in web development and DevOps, with a growing focus on cloud computing and scalable system design.
 
 <p align="center">
