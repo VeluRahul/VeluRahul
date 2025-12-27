@@ -38,15 +38,7 @@ Third-year Computer Science student experienced in web development and DevOps, w
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VeluRahul&show_icons=true&theme=aura)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=VeluRahul&layout=compact&theme=aura)
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VeluRahul&show_icons=true&theme=aura" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=VeluRahul&theme=aura&hide_border=false" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VeluRahul&layout=compact&theme=aura" />
-</p>
+
 
 
 
