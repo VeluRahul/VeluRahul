@@ -3,7 +3,7 @@
 Fourth-year Computer Science student experienced in web development and DevOps, with a growing focus on FDE and scalable system design.
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VeluRahul&color=blue&style=flat&base=456" />
+  <img src="https://komarev.com/ghpvc/?username=VeluRahul&color=blue&style=flat&base=416" />
 </p>
 
 
